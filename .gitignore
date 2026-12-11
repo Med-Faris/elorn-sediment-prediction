@@ -1,0 +1,8 @@
+data/*
+!data/README.md
+models/
+results/
+__pycache__/
+*.pyc
+catboost_info/
+.venv/
